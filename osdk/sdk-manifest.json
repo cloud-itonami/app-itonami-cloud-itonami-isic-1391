@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-139-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic1391",
+  "ontologySha256": "c1e1bb108fabe35dcb99898daef2032cdb90a9c53328bd241569be5626c991a1",
+  "ontologyMetadataSha256": "f58ca206777378fb1d613f9a7c8cbe64ef24797d22364541608f3e037020b7d9",
+  "sdkTreeSha256": "75008cb99b9f5249443b08e303f06ce1a9050ee09583e098bae1bdac37821d32",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "5a76de97d032e9a3e42989a62d10f7ff658585380b8c809010cb41d1e3e52001"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "f61446b175f016d7aa3ca71a4dc6410fa3fff4fcea6d671934ddf3704fdfb407"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "f7246f9d9b09819ddb8196dbbe54bf689821463a6daecb27d94badb436225f44"
+    },
+    {
+      "path": "sdk/ontology/actions/coordinateShipment.ts",
+      "sha256": "6c8d86e293ad4ccfa46e5d7a0e4710bcc3ee331f1883925a0be03158401b5e32"
+    },
+    {
+      "path": "sdk/ontology/actions/flagSafetyConcern.ts",
+      "sha256": "d6973660072e3b8bc89544a2cc69925637a00f96e445abb0416fdeca445a6e37"
+    },
+    {
+      "path": "sdk/ontology/actions/logProductionBatch.ts",
+      "sha256": "bcaa85694945611d49d738348b7875ed682c27768bc4f03d22692c9d3d24e4a6"
+    },
+    {
+      "path": "sdk/ontology/actions/resolveSafetyConcern.ts",
+      "sha256": "e27fa00153886162f810887d397cb16f4bcd00d8c0857044cfed88a4b8e22783"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleMaintenance.ts",
+      "sha256": "02aae858139ba0490f2c8edc0405a44fc279802fd1ac53daa6da59223d99465b"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "578c2c93046ae000dcb2a6bfdecbebbdd39929d542a5173ebb68a83550aaddef"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "f011ef25f0ee6841bff7563b4f799205b50c6285d1017cb1ec146fa51ad83971"
+    },
+    {
+      "path": "sdk/ontology/objects/FabricShipment.ts",
+      "sha256": "be20a9d70c20ff5c97837f0f9234b071d7000d7d8a49104302fff5ea66473975"
+    },
+    {
+      "path": "sdk/ontology/objects/KnittingMachine.ts",
+      "sha256": "aaaa224bc50640d309cc1db5b3fd150e40f002c9113fd4688261d3d83e20584e"
+    },
+    {
+      "path": "sdk/ontology/objects/MaintenanceSchedule.ts",
+      "sha256": "92fba96d7851dc1028e943c19e9e73c5de9f0a72585e723f2c0f630630608047"
+    },
+    {
+      "path": "sdk/ontology/objects/ProductionBatch.ts",
+      "sha256": "b80bd8af4ea12d589d91a256ac92077d6c3126fde2002762785dffda8909c8d1"
+    },
+    {
+      "path": "sdk/ontology/objects/SafetyConcern.ts",
+      "sha256": "d85592b8d1d384ed1fc6daf4a4e145f0655a76faf45ca4747a4f884334e6ca49"
+    },
+    {
+      "path": "sdk/ontology/objects/YarnMaterial.ts",
+      "sha256": "36bdddeebc512f0e100043f78a6be2e58c58de629f869deef1e606d0cc92b166"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
